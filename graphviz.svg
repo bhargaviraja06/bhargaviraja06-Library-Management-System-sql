@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1064pt" height="368pt" viewBox="0.00 0.00 1064.00 368.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 363.8)">
+<title>LibraryManagement</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-363.8 1060.01,-363.8 1060.01,4 -4,4"/>
+<!-- Authors -->
+<g id="node1" class="node">
+<title>Authors</title>
+<polygon fill="none" stroke="black" points="17.12,-236.3 17.12,-294.7 184.5,-294.7 184.5,-236.3 17.12,-236.3"/>
+<text xml:space="preserve" text-anchor="middle" x="49.24" y="-261.3" font-family="Arial" font-size="14.00">Authors</text>
+<polyline fill="none" stroke="black" points="81.37,-236.3 81.37,-294.7"/>
+<text xml:space="preserve" text-anchor="start" x="89.37" y="-278.1" font-family="Arial" font-size="14.00">AuthorID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="89.37" y="-261.3" font-family="Arial" font-size="14.00"> Name</text>
+<text xml:space="preserve" text-anchor="start" x="89.37" y="-244.5" font-family="Arial" font-size="14.00"> Country</text>
+</g>
+<!-- Books -->
+<g id="node4" class="node">
+<title>Books</title>
+<polygon fill="none" stroke="black" points="305.28,-206.5 305.28,-298.5 483.55,-298.5 483.55,-206.5 305.28,-206.5"/>
+<text xml:space="preserve" text-anchor="middle" x="332.73" y="-248.3" font-family="Arial" font-size="14.00">Books</text>
+<polyline fill="none" stroke="black" points="360.19,-206.5 360.19,-298.5"/>
+<text xml:space="preserve" text-anchor="start" x="368.19" y="-281.9" font-family="Arial" font-size="14.00">BookID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="368.19" y="-265.1" font-family="Arial" font-size="14.00"> Title</text>
+<text xml:space="preserve" text-anchor="start" x="368.19" y="-248.3" font-family="Arial" font-size="14.00"> AuthorID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="368.19" y="-231.5" font-family="Arial" font-size="14.00"> PublisherID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="368.19" y="-214.7" font-family="Arial" font-size="14.00"> Availability</text>
+</g>
+<!-- Authors&#45;&gt;Books -->
+<g id="edge1" class="edge">
+<title>Authors-&gt;Books</title>
+<path fill="none" stroke="black" d="M184.98,-261.79C218.78,-260.29 258.12,-258.53 293.46,-256.96"/>
+<polygon fill="black" stroke="black" points="293.44,-260.46 303.27,-256.52 293.12,-253.47 293.44,-260.46"/>
+<text xml:space="preserve" text-anchor="middle" x="245.67" y="-264.36" font-family="Times,serif" font-size="14.00">1..N</text>
+</g>
+<!-- Publishers -->
+<g id="node2" class="node">
+<title>Publishers</title>
+<polygon fill="none" stroke="black" points="0,-159.3 0,-217.7 201.62,-217.7 201.62,-159.3 0,-159.3"/>
+<text xml:space="preserve" text-anchor="middle" x="40.68" y="-184.3" font-family="Arial" font-size="14.00">Publishers</text>
+<polyline fill="none" stroke="black" points="81.37,-159.3 81.37,-217.7"/>
+<text xml:space="preserve" text-anchor="start" x="89.37" y="-201.1" font-family="Arial" font-size="14.00">PublisherID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="89.37" y="-184.3" font-family="Arial" font-size="14.00"> Name</text>
+<text xml:space="preserve" text-anchor="start" x="89.37" y="-167.5" font-family="Arial" font-size="14.00"> Location</text>
+</g>
+<!-- Publishers&#45;&gt;Books -->
+<g id="edge2" class="edge">
+<title>Publishers-&gt;Books</title>
+<path fill="none" stroke="black" d="M201.76,-210.44C231.43,-216.95 263.93,-224.08 293.6,-230.59"/>
+<polygon fill="black" stroke="black" points="292.82,-234.01 303.34,-232.73 294.33,-227.17 292.82,-234.01"/>
+<text xml:space="preserve" text-anchor="middle" x="245.67" y="-228.53" font-family="Times,serif" font-size="14.00">1..N</text>
+</g>
+<!-- Categories -->
+<g id="node3" class="node">
+<title>Categories</title>
+<polygon fill="none" stroke="black" points="293.21,-317.7 293.21,-359.3 495.61,-359.3 495.61,-317.7 293.21,-317.7"/>
+<text xml:space="preserve" text-anchor="middle" x="335.06" y="-334.3" font-family="Arial" font-size="14.00">Categories</text>
+<polyline fill="none" stroke="black" points="376.92,-317.7 376.92,-359.3"/>
+<text xml:space="preserve" text-anchor="start" x="384.92" y="-342.7" font-family="Arial" font-size="14.00">CategoryID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="384.92" y="-325.9" font-family="Arial" font-size="14.00"> CategoryName</text>
+</g>
+<!-- BookCategories -->
+<g id="node5" class="node">
+<title>BookCategories</title>
+<polygon fill="none" stroke="black" points="580.99,-295.7 580.99,-337.3 852.64,-337.3 852.64,-295.7 580.99,-295.7"/>
+<text xml:space="preserve" text-anchor="middle" x="642.69" y="-312.3" font-family="Arial" font-size="14.00">Book_Categories</text>
+<polyline fill="none" stroke="black" points="704.38,-295.7 704.38,-337.3"/>
+<text xml:space="preserve" text-anchor="start" x="712.38" y="-320.7" font-family="Arial" font-size="14.00">BookID (FK, PK)</text>
+<text xml:space="preserve" text-anchor="start" x="712.38" y="-303.9" font-family="Arial" font-size="14.00"> CategoryID (FK, PK)</text>
+</g>
+<!-- Categories&#45;&gt;BookCategories -->
+<g id="edge3" class="edge">
+<title>Categories-&gt;BookCategories</title>
+<path fill="none" stroke="black" d="M495.91,-331.6C519.23,-330 544.51,-328.26 569.35,-326.56"/>
+<polygon fill="black" stroke="black" points="569.48,-330.06 579.21,-325.88 569,-323.07 569.48,-330.06"/>
+<text xml:space="preserve" text-anchor="middle" x="540.04" y="-334.32" font-family="Times,serif" font-size="14.00">1..N</text>
+</g>
+<!-- Books&#45;&gt;BookCategories -->
+<g id="edge4" class="edge">
+<title>Books-&gt;BookCategories</title>
+<path fill="none" stroke="black" d="M483.81,-270.16C519.13,-277.21 560.32,-285.44 598.11,-292.99"/>
+<polygon fill="black" stroke="black" points="597.21,-296.38 607.71,-294.91 598.59,-289.51 597.21,-296.38"/>
+<text xml:space="preserve" text-anchor="middle" x="540.04" y="-288.7" font-family="Times,serif" font-size="14.00">1..N</text>
+</g>
+<!-- Loans -->
+<g id="node8" class="node">
+<title>Loans</title>
+<polygon fill="none" stroke="black" points="631.57,-68.1 631.57,-176.9 802.05,-176.9 802.05,-68.1 631.57,-68.1"/>
+<text xml:space="preserve" text-anchor="middle" x="658.64" y="-118.3" font-family="Arial" font-size="14.00">Loans</text>
+<polyline fill="none" stroke="black" points="685.72,-68.1 685.72,-176.9"/>
+<text xml:space="preserve" text-anchor="start" x="693.72" y="-160.3" font-family="Arial" font-size="14.00">LoanID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="693.72" y="-143.5" font-family="Arial" font-size="14.00"> BookID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="693.72" y="-126.7" font-family="Arial" font-size="14.00"> MemberID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="693.72" y="-109.9" font-family="Arial" font-size="14.00"> StaffID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="693.72" y="-93.1" font-family="Arial" font-size="14.00"> LoanDate</text>
+<text xml:space="preserve" text-anchor="start" x="693.72" y="-76.3" font-family="Arial" font-size="14.00"> ReturnDate</text>
+</g>
+<!-- Books&#45;&gt;Loans -->
+<g id="edge6" class="edge">
+<title>Books-&gt;Loans</title>
+<path fill="none" stroke="black" d="M483.81,-216.63C526.33,-199.38 577.37,-178.67 620.73,-161.08"/>
+<polygon fill="black" stroke="black" points="621.94,-164.37 629.89,-157.36 619.31,-157.88 621.94,-164.37"/>
+<text xml:space="preserve" text-anchor="middle" x="540.04" y="-207.17" font-family="Times,serif" font-size="14.00">1..N</text>
+</g>
+<!-- Members -->
+<g id="node6" class="node">
+<title>Members</title>
+<polygon fill="none" stroke="black" points="289.72,-111.9 289.72,-187.1 499.1,-187.1 499.1,-111.9 289.72,-111.9"/>
+<text xml:space="preserve" text-anchor="middle" x="326.9" y="-145.3" font-family="Arial" font-size="14.00">Members</text>
+<polyline fill="none" stroke="black" points="364.07,-111.9 364.07,-187.1"/>
+<text xml:space="preserve" text-anchor="start" x="372.07" y="-170.5" font-family="Arial" font-size="14.00">MemberID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="372.07" y="-153.7" font-family="Arial" font-size="14.00"> Name</text>
+<text xml:space="preserve" text-anchor="start" x="372.07" y="-136.9" font-family="Arial" font-size="14.00"> Contact</text>
+<text xml:space="preserve" text-anchor="start" x="372.07" y="-120.1" font-family="Arial" font-size="14.00"> RegisteredBy (FK)</text>
+</g>
+<!-- Members&#45;&gt;Loans -->
+<g id="edge5" class="edge">
+<title>Members-&gt;Loans</title>
+<path fill="none" stroke="black" d="M499.44,-140.73C538.27,-137.46 582.15,-133.76 620.19,-130.56"/>
+<polygon fill="black" stroke="black" points="620.09,-134.08 629.76,-129.75 619.5,-127.1 620.09,-134.08"/>
+<text xml:space="preserve" text-anchor="middle" x="540.04" y="-143.41" font-family="Times,serif" font-size="14.00">1..N</text>
+</g>
+<!-- Staff -->
+<g id="node7" class="node">
+<title>Staff</title>
+<polygon fill="none" stroke="black" points="33.07,-47.3 33.07,-105.7 168.55,-105.7 168.55,-47.3 33.07,-47.3"/>
+<text xml:space="preserve" text-anchor="middle" x="55.47" y="-72.3" font-family="Arial" font-size="14.00">Staff</text>
+<polyline fill="none" stroke="black" points="77.87,-47.3 77.87,-105.7"/>
+<text xml:space="preserve" text-anchor="start" x="85.87" y="-89.1" font-family="Arial" font-size="14.00">StaffID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="85.87" y="-72.3" font-family="Arial" font-size="14.00"> Name</text>
+<text xml:space="preserve" text-anchor="start" x="85.87" y="-55.5" font-family="Arial" font-size="14.00"> Role</text>
+</g>
+<!-- Staff&#45;&gt;Members -->
+<g id="edge8" class="edge">
+<title>Staff-&gt;Members</title>
+<path fill="none" stroke="black" d="M168.71,-93.25C201.23,-101.39 241.25,-111.41 278.45,-120.72"/>
+<polygon fill="black" stroke="black" points="277.36,-124.06 287.91,-123.09 279.06,-117.26 277.36,-124.06"/>
+<text xml:space="preserve" text-anchor="middle" x="245.67" y="-121.57" font-family="Times,serif" font-size="14.00">Registers</text>
+</g>
+<!-- Staff&#45;&gt;Loans -->
+<g id="edge9" class="edge">
+<title>Staff-&gt;Loans</title>
+<path fill="none" stroke="black" d="M168.77,-75.1C247.88,-74.12 383.38,-74.59 499.1,-85.7 539.04,-89.53 582.72,-96.42 620.33,-103.21"/>
+<polygon fill="black" stroke="black" points="619.33,-106.59 629.79,-104.95 620.59,-99.7 619.33,-106.59"/>
+<text xml:space="preserve" text-anchor="middle" x="394.41" y="-89.9" font-family="Times,serif" font-size="14.00">Processes</text>
+</g>
+<!-- Fines -->
+<g id="node9" class="node">
+<title>Fines</title>
+<polygon fill="none" stroke="black" points="909.64,-0.5 909.64,-92.5 1056.01,-92.5 1056.01,-0.5 909.64,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="934.76" y="-42.3" font-family="Arial" font-size="14.00">Fines</text>
+<polyline fill="none" stroke="black" points="959.87,-0.5 959.87,-92.5"/>
+<text xml:space="preserve" text-anchor="start" x="967.87" y="-75.9" font-family="Arial" font-size="14.00">FineID (PK)</text>
+<text xml:space="preserve" text-anchor="start" x="967.87" y="-59.1" font-family="Arial" font-size="14.00"> LoanID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="967.87" y="-42.3" font-family="Arial" font-size="14.00"> StaffID (FK)</text>
+<text xml:space="preserve" text-anchor="start" x="967.87" y="-25.5" font-family="Arial" font-size="14.00"> Amount</text>
+<text xml:space="preserve" text-anchor="start" x="967.87" y="-8.7" font-family="Arial" font-size="14.00"> PaidStatus</text>
+</g>
+<!-- Staff&#45;&gt;Fines -->
+<g id="edge10" class="edge">
+<title>Staff-&gt;Fines</title>
+<path fill="none" stroke="black" d="M168.78,-72.88C185.39,-72.04 203.15,-71.19 219.62,-70.5 466,-60.14 757.36,-52.15 897.81,-48.57"/>
+<polygon fill="black" stroke="black" points="897.87,-52.06 907.78,-48.31 897.69,-45.07 897.87,-52.06"/>
+<text xml:space="preserve" text-anchor="middle" x="540.04" y="-63.75" font-family="Times,serif" font-size="14.00">Collects</text>
+</g>
+<!-- Loans&#45;&gt;Fines -->
+<g id="edge7" class="edge">
+<title>Loans-&gt;Fines</title>
+<path fill="none" stroke="black" d="M802.44,-98.14C833.06,-89.32 867.61,-79.38 898.16,-70.58"/>
+<polygon fill="black" stroke="black" points="899.12,-73.95 907.76,-67.82 897.18,-67.22 899.12,-73.95"/>
+<text xml:space="preserve" text-anchor="middle" x="881.14" y="-81.89" font-family="Times,serif" font-size="14.00">1..1</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Management Project</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0; padding: 0;
+    background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+body::before {
+    content: "";
+    position: fixed; top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+header {
+    width: 100%; padding: 50px 0;
+    text-align: center; font-size: 3rem; font-weight: bold;
+    color: #f1c40f; text-shadow: 2px 2px 8px #000;
+}
+.buttons-container {
+    display: flex; flex-wrap: wrap; justify-content: center; margin: 30px 0; gap: 20px;
+}
+.buttons-container a {
+    padding: 15px 25px; font-size: 1rem; text-decoration: none;
+    border-radius: 8px; background-color: rgba(52, 152, 219, 0.8); color: #fff;
+    transition: all 0.3s ease; box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+.buttons-container a:hover {
+    background-color: rgba(41, 128, 185, 0.9);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+table {
+    display: none;
+    border-collapse: collapse; width: 90%; margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); background-color: rgba(255,255,255,0.9); color: #000;
+}
+table:target {
+    display: table;
+}
+th, td { border: 1px solid #ddd; padding: 12px 15px; text-align: left; }
+th { background-color: #2980b9; color: #fff; }
+tr:nth-child(even) { background-color: rgba(0,0,0,0.05); }
+h2 { text-align: center; color: #fff; text-shadow: 1px 1px #000; }
+</style>
+</head>
+<body>
+
+<header>Library Management Project</header>
+
+<div class="buttons-container">
+    <a href="#Authors">Authors</a>
+    <a href="#Books">Books</a>
+    <a href="#Members">Members</a>
+    <a href="#Loans">Loans</a>
+    <a href="#Categories">Categories</a>
+    <a href="#Fines">Fines</a>
+    <a href="#Publishers">Publishers</a>
+    <a href="#Staff">Staff</a>
+</div>
+
+<!-- Authors -->
+<table id="Authors">
+<tr><th>ID</th><th>Name</th><th>Birth Year</th></tr>
+<tr><td>1</td><td>R.K. Narayan</td><td>1906</td></tr>
+<tr><td>2</td><td>C. Rajagopalachari</td><td>1878</td></tr>
+<tr><td>3</td><td>K. Shivaram Karanth</td><td>1902</td></tr>
+<tr><td>4</td><td>M.T. Vasudevan Nair</td><td>1933</td></tr>
+<tr><td>5</td><td>U.R. Ananthamurthy</td><td>1932</td></tr>
+<tr><td>6</td><td>K. Satyamurthy</td><td>1951</td></tr>
+<tr><td>7</td><td>A. Roy</td><td>1961</td></tr>
+<tr><td>8</td><td>C. Bhagat</td><td>1974</td></tr>
+<tr><td>9</td><td>S. Murty</td><td>1950</td></tr>
+<tr><td>10</td><td>D. Pattanaik</td><td>1970</td></tr>
+<tr><td>11</td><td>S. Tharoor</td><td>1956</td></tr>
+<tr><td>12</td><td>V. Seth</td><td>1952</td></tr>
+</table>
+
+<!-- Books -->
+<table id="Books">
+<tr><th>ID</th><th>Title</th><th>Author ID</th><th>Available</th></tr>
+<tr><td>1</td><td>Malgudi Days</td><td>1</td><td>Yes</td></tr>
+<tr><td>2</td><td>Kalpana Chawla: A Biography</td><td>2</td><td>Yes</td></tr>
+<tr><td>3</td><td>Chomana Dudi</td><td>3</td><td>No</td></tr>
+<tr><td>4</td><td>Naalukettu</td><td>4</td><td>Yes</td></tr>
+<tr><td>5</td><td>Samskara</td><td>5</td><td>Yes</td></tr>
+<tr><td>6</td><td>Poems of K. Satyamurthy</td><td>6</td><td>No</td></tr>
+<tr><td>7</td><td>The God of Small Things</td><td>7</td><td>Yes</td></tr>
+<tr><td>8</td><td>Five Point Someone</td><td>8</td><td>Yes</td></tr>
+<tr><td>9</td><td>Wise and Otherwise</td><td>9</td><td>No</td></tr>
+<tr><td>10</td><td>My Gita</td><td>10</td><td>Yes</td></tr>
+<tr><td>11</td><td>The Great Indian Novel</td><td>11</td><td>Yes</td></tr>
+<tr><td>12</td><td>A Suitable Boy</td><td>12</td><td>No</td></tr>
+</table>
+
+<!-- Members -->
+<table id="Members">
+<tr><th>ID</th><th>Name</th><th>Join Date</th><th>Contact</th></tr>
+<tr><td>1</td><td>Ashok R</td><td>2023-01-15</td><td>9876543210</td></tr>
+<tr><td>2</td><td>Bhavana S</td><td>2022-11-20</td><td>8765432109</td></tr>
+<tr><td>3</td><td>Chandra K</td><td>2023-02-05</td><td>7654321098</td></tr>
+<tr><td>4</td><td>Dinesh M</td><td>2023-03-12</td><td>6543210987</td></tr>
+<tr><td>5</td><td>Elina P</td><td>2022-12-25</td><td>5432109876</td></tr>
+<tr><td>6</td><td>Farhan R</td><td>2023-01-10</td><td>4321098765</td></tr>
+<tr><td>7</td><td>Geetha T</td><td>2023-04-05</td><td>3210987654</td></tr>
+<tr><td>8</td><td>Harish V</td><td>2023-05-01</td><td>2109876543</td></tr>
+<tr><td>9</td><td>Isha N</td><td>2023-06-18</td><td>1098765432</td></tr>
+<tr><td>10</td><td>Jayanth K</td><td>2023-07-22</td><td>9988776655</td></tr>
+<tr><td>11</td><td>Kavya S</td><td>2023-08-10</td><td>8877665544</td></tr>
+<tr><td>12</td><td>Lokesh R</td><td>2023-09-02</td><td>7766554433</td></tr>
+</table>
+
+<!-- Loans -->
+<table id="Loans">
+<tr><th>ID</th><th>Book ID</th><th>Member ID</th><th>Loan Date</th><th>Return Date</th><th>Due Fee</th></tr>
+<tr><td>1</td><td>3</td><td>1</td><td>2025-08-01</td><td>2025-08-10</td><td>0</td></tr>
+<tr><td>2</td><td>6</td><td>2</td><td>2025-08-03</td><td>2025-08-12</td><td>10</td></tr>
+<tr><td>3</td><td>9</td><td>3</td><td>2025-08-05</td><td>2025-08-15</td><td>0</td></tr>
+<tr><td>4</td><td>12</td><td>4</td><td>2025-08-06</td><td>2025-08-16</td><td>20</td></tr>
+<tr><td>5</td><td>5</td><td>5</td><td>2025-08-07</td><td>2025-08-17</td><td>0</td></tr>
+<tr><td>6</td><td>7</td><td>6</td><td>2025-08-08</td><td>2025-08-18</td><td>0</td></tr>
+<tr><td>7</td><td>1</td><td>7</td><td>2025-08-09</td><td>2025-08-19</td><td>0</td></tr>
+<tr><td>8</td><td>2</td><td>8</td><td>2025-08-10</td><td>2025-08-20</td><td>0</td></tr>
+<tr><td>9</td><td>4</td><td>9</td><td>2025-08-11</td><td>2025-08-21</td><td>15</td></tr>
+<tr><td>10</td><td>8</td><td>10</td><td>2025-08-12</td><td>2025-08-22</td><td>0</td></tr>
+<tr><td>11</td><td>10</td><td>11</td><td>2025-08-13</td><td>2025-08-23</td><td>5</td></tr>
+<tr><td>12</td><td>11</td><td>12</td><td>2025-08-14</td><td>2025-08-24</td><td>0</td></tr>
+</table>
+
+<!-- Categories -->
+<table id="Categories">
+<tr><th>ID</th><th>Category Name</th></tr>
+<tr><td>1</td><td>Fiction</td></tr>
+<tr><td>2</td><td>Non-Fiction</td></tr>
+<tr><td>3</td><td>Biography</td></tr>
+<tr><td>4</td><td>Science</td></tr>
+<tr><td>5</td><td>Poetry</td></tr>
+<tr><td>6</td><td>History</td></tr>
+<tr><td>7</td><td>Mythology</td></tr>
+<tr><td>8</td><td>Self-help</td></tr>
+<tr><td>9</td><td>Technology</td></tr>
+<tr><td>10</td><td>Philosophy</td></tr>
+<tr><td>11</td><td>Thriller</td></tr>
+<tr><td>12</td><td>Romance</td></tr>
+</table>
+
+<!-- Fines -->
+<table id="Fines">
+<tr><th>ID</th><th>Loan ID</th><th>Amount</th><th>Paid</th></tr>
+<tr><td>1</td><td>2</td><td>10</td><td>No</td></tr>
+<tr><td>2</td><td>4</td><td>20</td><td>Yes</td></tr>
+<tr><td>3</td><td>9</td><td>15</td><td>No</td></tr>
+<tr><td>4</td><td>11</td><td>5</td><td>Yes</td></tr>
+<tr><td>5</td><td>3</td><td>0</td><td>Yes</td></tr>
+<tr><td>6</td><td>1</td><td>0</td><td>Yes</td></tr>
+<tr><td>7</td><td>5</td><td>0</td><td>Yes</td></tr>
+<tr><td>8</td><td>6</td><td>0</td><td>Yes</td></tr>
+<tr><td>9</td><td>7</td><td>0</td><td>Yes</td></tr>
+<tr><td>10</td><td>8</td><td>0</td><td>Yes</td></tr>
+<tr><td>11</td><td>10</td><td>0</td><td>Yes</td></tr>
+<tr><td>12</td><td>12</td><td>0</td><td>Yes</td></tr>
+</table>
+
+<!-- Publishers -->
+<table id="Publishers">
+<tr><th>ID</th><th>Name</th><th>Contact</th></tr>
+<tr><td>1</td><td>Penguin India</td><td>011-12345678</td></tr>
+<tr><td>2</td><td>HarperCollins</td><td>011-23456789</td></tr>
+<tr><td>3</td><td>Oxford Press</td><td>011-34567890</td></tr>
+<tr><td>4</td><td>Macmillan</td><td>011-45678901</td></tr>
+<tr><td>5</td><td>Rupa Publications</td><td>011-56789012</td></tr>
+<tr><td>6</td><td>Scholastic</td><td>011-67890123</td></tr>
+<tr><td>7</td><td>Random House</td><td>011-78901234</td></tr>
+<tr><td>8</td><td>Hachette</td><td>011-89012345</td></tr>
+<tr><td>9</td><td>Jaico</td><td>011-90123456</td></tr>
+<tr><td>10</td><td>Orient Blackswan</td><td>011-01234567</td></tr>
+<tr><td>11</td><td>Westland</td><td>011-12345098</td></tr>
+<tr><td>12</td><td>Eastwest</td><td>011-23456098</td></tr>
+</table>
+
+<!-- Staff -->
+<table id="Staff">
+<tr><th>ID</th><th>Name</th><th>Role</th><th>Contact</th></tr>
+<tr><td>1</td><td>Ravi K</td><td>Librarian</td><td>9876501234</td></tr>
+<tr><td>2</td><td>Sangeeta P</td><td>Assistant</td><td>8765401234</td></tr>
+<tr><td>3</td><td>Manoj T</td><td>Clerk</td><td>7654301234</td></tr>
+<tr><td>4</td><td>Priya S</td><td>Receptionist</td><td>6543201234</td></tr>
+<tr><td>5</td><td>Ajay R</td><td>Security</td><td>5432101234</td></tr>
+<tr><td>6</td><td>Leela M</td><td>Cleaner</td><td>4321001234</td></tr>
+<tr><td>7</td><td>Vikram D</td><td>Librarian</td><td>3210001234</td></tr>
+<tr><td>8</td><td>Anita N</td><td>Assistant</td><td>2100001234</td></tr>
+<tr><td>9</td><td>Sunil K</td><td>Clerk</td><td>1999001234</td></tr>
+<tr><td>10</td><td>Meera P</td><td>Receptionist</td><td>1888001234</td></tr>
+<tr><td>11</td><td>Ramesh V</td><td>Security</td><td>1777001234</td></tr>
+<tr><td>12</td><td>Shweta L</td><td>Cleaner</td><td>1666001234</td></tr>
+</table>
+
+</body>
+</html
